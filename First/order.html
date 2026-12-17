@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfume Palacio | Order Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Perfume Palacio</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="fragrances.html">Fragrances</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a class="active" href="order.html">Order Online</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Online Ordering</p>
+        <h1>Order Your Signature Scent Online</h1>
+        <p class="lead">
+          Select your fragrance, bottle size, and delivery preference below to prepare
+          an online order request.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container order-grid">
+        <form class="order-form card" action="#" method="get">
+          <h2>Online Order Form</h2>
+          <p class="form-note">
+            Demo only: No real payments or orders are processed on this static academic site.
+          </p>
+
+          <div class="form-group">
+            <label for="customer-name">Full Name</label>
+            <input
+              type="text"
+              id="customer-name"
+              name="customer-name"
+              placeholder="e.g., Juan Dela Cruz"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="customer-email">Email Address</label>
+            <input
+              type="email"
+              id="customer-email"
+              name="customer-email"
+              placeholder="e.g., juan@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="fragrance">Select Fragrance</label>
+            <select id="fragrance" name="fragrance" required>
+              <option value="">-- Choose a Fragrance --</option>
+              <option value="palacio-dawn">Palacio Dawn (Crisp Citrus)</option>
+              <option value="sunlit-pomelo">Sunlit Pomelo (Crisp Citrus)</option>
+              <option value="dama-de-noche">Dama de Noche (Royal Floral)</option>
+              <option value="velvet-rose-oud">Velvet Rose &amp; Oud (Royal Floral)</option>
+              <option value="golden-courtyard">Golden Courtyard (Warm Amber)</option>
+              <option value="royal-sanctuary">Royal Sanctuary (Warm Amber)</option>
+              <option value="velvet-fig">Velvet Fig (Fruity Woody)</option>
+              <option value="cedar-rain">Cedar &amp; Rain (Fresh Woody)</option>
+              <option value="discovery-set">4-Piece Travel Discovery Set</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bottle-size">Bottle Size</label>
+              <select id="bottle-size" name="bottle-size" required>
+                <option value="10ml">10 mL Travel Spray</option>
+                <option value="30ml">30 mL Bottle</option>
+                <option value="50ml">50 mL Signature Bottle</option>
+                <option value="set">Discovery / Gift Set</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">Quantity</label>
+              <input
+                type="number"
+                id="quantity"
+                name="quantity"
+                min="1"
+                max="20"
+                value="1"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="fulfillment">Delivery Method</label>
+            <select id="fulfillment" name="fulfillment" required>
+              <option value="courier">Local Courier Delivery</option>
+              <option value="shipping">Standard Shipping</option>
+              <option value="pickup">Studio Pickup</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Delivery Address / Gift Note (Optional)</label>
+            <textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              placeholder="Include your sample address or a short gift card message..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Submit Demo Order
+          </button>
+        </form>
+
+        <aside class="order-info">
+          <div class="card">
+            <h3>How Online Ordering Works</h3>
+            <ol class="steps-list">
+              <li>Fill out the online order form with your chosen scent and size.</li>
+              <li>Wait for a confirmation email with the sample price total and shipping fee.</li>
+              <li>Choose your preferred payment method (e-wallet or bank transfer on live orders).</li>
+              <li>Receive your tracking number once your bottle is packed and dispatched.</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3>Sample Shipping Schedule</h3>
+            <p>
+              <strong>Order Processing:</strong> 1–2 business days<br />
+              <strong>Local Delivery:</strong> Same-day or next-day<br />
+              <strong>Regional Shipping:</strong> 3–5 business days
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Perfume Palacio</strong> — IT 111 Introduction to Computing Final Project
+        by Lorenze Paduhinog.
+      </p>
+      <p class="footer-note">
+        Academic website project. Do not enter real passwords, payment details, or sensitive personal data.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
